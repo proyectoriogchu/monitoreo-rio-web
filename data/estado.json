@@ -1,5 +1,5 @@
 {
-  "generado_en": "2026-12-05T01:34:09Z",
+  "generado_en": "2026-12-05T10:14:58Z",
   "periodo_lluvia": "Período 22/10/26 09:00hs al 23/10/26 09:00hs",
   "lluvia_actualizado_en": "2026-10-23T12:00:00Z",
   "clima": {
@@ -156,48 +156,12 @@
       "nombre": "Gualeguaychú",
       "nivel": "Sin Datos",
       "lluvia_24h_mm": null,
-      "valor_actual": 2.41,
+      "valor_actual": 2.31,
       "tendencia": "baja",
-      "hora_actualizacion": "22hs",
-      "variacion_1h": -0.01,
-      "variacion_24h": -0.34,
+      "hora_actualizacion": "07hs",
+      "variacion_1h": -0.02,
+      "variacion_24h": -0.28,
       "historial": [
-        {
-          "fecha": "2026-12-03T02:00:00Z",
-          "valor": 2.84
-        },
-        {
-          "fecha": "2026-12-03T03:00:00Z",
-          "valor": 2.87
-        },
-        {
-          "fecha": "2026-12-03T04:00:00Z",
-          "valor": 2.88
-        },
-        {
-          "fecha": "2026-12-03T05:00:00Z",
-          "valor": 2.89
-        },
-        {
-          "fecha": "2026-12-03T06:00:00Z",
-          "valor": 2.9
-        },
-        {
-          "fecha": "2026-12-03T07:00:00Z",
-          "valor": 2.94
-        },
-        {
-          "fecha": "2026-12-03T08:00:00Z",
-          "valor": 2.98
-        },
-        {
-          "fecha": "2026-12-03T09:00:00Z",
-          "valor": 3.03
-        },
-        {
-          "fecha": "2026-12-03T10:00:00Z",
-          "valor": 3.07
-        },
         {
           "fecha": "2026-12-03T11:00:00Z",
           "valor": 3.08
@@ -353,9 +317,45 @@
         {
           "fecha": "2026-12-05T01:34:09Z",
           "valor": 2.41
+        },
+        {
+          "fecha": "2026-12-05T02:00:00Z",
+          "valor": 2.4
+        },
+        {
+          "fecha": "2026-12-05T03:00:00Z",
+          "valor": 2.39
+        },
+        {
+          "fecha": "2026-12-05T04:00:00Z",
+          "valor": 2.38
+        },
+        {
+          "fecha": "2026-12-05T05:00:00Z",
+          "valor": 2.37
+        },
+        {
+          "fecha": "2026-12-05T06:00:00Z",
+          "valor": 2.36
+        },
+        {
+          "fecha": "2026-12-05T07:00:00Z",
+          "valor": 2.35
+        },
+        {
+          "fecha": "2026-12-05T08:00:00Z",
+          "valor": 2.33
+        },
+        {
+          "fecha": "2026-12-05T09:00:00Z",
+          "valor": 2.33
+        },
+        {
+          "fecha": "2026-12-05T10:14:58Z",
+          "valor": 2.31
         }
       ],
-      "nivel_actualizado_en": "2026-12-05T01:34:09Z",
+      "nivel_actualizado_en": "2026-12-05T10:14:58Z",
       "valores_descartados": [],
       "lectura_a_confirmar": false
     },
