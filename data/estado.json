@@ -1,5 +1,5 @@
 {
-  "generado_en": "2026-12-10T06:21:29Z",
+  "generado_en": "2026-12-10T11:06:03Z",
   "periodo_lluvia": "Período 22/10/26 09:00hs al 23/10/26 09:00hs",
   "lluvia_actualizado_en": "2026-10-23T12:00:00Z",
   "clima": {
@@ -156,64 +156,12 @@
       "nombre": "Gualeguaychú",
       "nivel": "Sin Datos",
       "lluvia_24h_mm": null,
-      "valor_actual": 2.06,
-      "tendencia": "sube",
-      "hora_actualizacion": "19hs",
-      "variacion_1h": 0.03,
-      "variacion_24h": -0.32,
+      "valor_actual": 2.07,
+      "tendencia": "baja",
+      "hora_actualizacion": "08hs",
+      "variacion_1h": -0.02,
+      "variacion_24h": -0.15,
       "historial": [
-        {
-          "fecha": "2026-12-07T23:37:20Z",
-          "valor": 2.15
-        },
-        {
-          "fecha": "2026-12-08T00:00:00Z",
-          "valor": 2.18
-        },
-        {
-          "fecha": "2026-12-08T01:00:00Z",
-          "valor": 2.19
-        },
-        {
-          "fecha": "2026-12-08T02:00:00Z",
-          "valor": 2.28
-        },
-        {
-          "fecha": "2026-12-08T03:00:00Z",
-          "valor": 2.38
-        },
-        {
-          "fecha": "2026-12-08T04:00:00Z",
-          "valor": 2.4
-        },
-        {
-          "fecha": "2026-12-08T05:00:00Z",
-          "valor": 2.49
-        },
-        {
-          "fecha": "2026-12-08T06:00:00Z",
-          "valor": 2.59
-        },
-        {
-          "fecha": "2026-12-08T07:00:00Z",
-          "valor": 2.59
-        },
-        {
-          "fecha": "2026-12-08T08:00:00Z",
-          "valor": 2.58
-        },
-        {
-          "fecha": "2026-12-08T09:56:10Z",
-          "valor": 2.57
-        },
-        {
-          "fecha": "2026-12-08T10:00:00Z",
-          "valor": 2.51
-        },
-        {
-          "fecha": "2026-12-08T11:00:00Z",
-          "valor": 2.48
-        },
         {
           "fecha": "2026-12-08T12:00:00Z",
           "valor": 2.43
@@ -353,9 +301,61 @@
         {
           "fecha": "2026-12-09T22:06:26Z",
           "valor": 2.06
+        },
+        {
+          "fecha": "2026-12-09T23:00:00Z",
+          "valor": 2.09
+        },
+        {
+          "fecha": "2026-12-10T00:00:00Z",
+          "valor": 2.05
+        },
+        {
+          "fecha": "2026-12-10T01:00:00Z",
+          "valor": 2.04
+        },
+        {
+          "fecha": "2026-12-10T02:00:00Z",
+          "valor": 2.01
+        },
+        {
+          "fecha": "2026-12-10T03:00:00Z",
+          "valor": 1.98
+        },
+        {
+          "fecha": "2026-12-10T04:00:00Z",
+          "valor": 1.95
+        },
+        {
+          "fecha": "2026-12-10T05:00:00Z",
+          "valor": 1.94
+        },
+        {
+          "fecha": "2026-12-10T06:00:00Z",
+          "valor": 1.93
+        },
+        {
+          "fecha": "2026-12-10T07:00:00Z",
+          "valor": 1.96
+        },
+        {
+          "fecha": "2026-12-10T08:00:00Z",
+          "valor": 2.03
+        },
+        {
+          "fecha": "2026-12-10T09:00:00Z",
+          "valor": 2.08
+        },
+        {
+          "fecha": "2026-12-10T10:00:00Z",
+          "valor": 2.09
+        },
+        {
+          "fecha": "2026-12-10T11:06:03Z",
+          "valor": 2.07
         }
       ],
-      "nivel_actualizado_en": "2026-12-09T22:06:26Z",
+      "nivel_actualizado_en": "2026-12-10T11:06:03Z",
       "valores_descartados": [],
       "lectura_a_confirmar": false
     },
