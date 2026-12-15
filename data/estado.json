@@ -1,5 +1,5 @@
 {
-  "generado_en": "2026-12-15T10:33:15Z",
+  "generado_en": "2026-12-15T12:05:11Z",
   "periodo_lluvia": "Período 22/10/26 09:00hs al 23/10/26 09:00hs",
   "lluvia_actualizado_en": "2026-10-23T12:00:00Z",
   "clima": {
@@ -13,42 +13,29 @@
     "lon": -58.5108,
     "dias": [
       {
-        "fecha": "2026-12-14",
-        "codigo_wmo": 51,
-        "condicion": "lluvia",
-        "temp_max": 29.9,
-        "temp_min": 18.3,
-        "precipitacion_mm": 0.4,
-        "prob_precipitacion": 16,
-        "viento_max_kmh": 19.1,
-        "rafagas_max_kmh": 43.2,
-        "viento_direccion_grados": 255,
-        "viento_direccion": "O"
-      },
-      {
         "fecha": "2026-12-15",
         "codigo_wmo": 3,
         "condicion": "nublado",
         "temp_max": 27.5,
-        "temp_min": 16.5,
+        "temp_min": 16.6,
         "precipitacion_mm": 0.0,
         "prob_precipitacion": 0,
-        "viento_max_kmh": 17.8,
-        "rafagas_max_kmh": 37.4,
-        "viento_direccion_grados": 220,
+        "viento_max_kmh": 18.5,
+        "rafagas_max_kmh": 41.4,
+        "viento_direccion_grados": 225,
         "viento_direccion": "SO"
       },
       {
         "fecha": "2026-12-16",
         "codigo_wmo": 3,
         "condicion": "nublado",
-        "temp_max": 30.1,
-        "temp_min": 16.2,
+        "temp_max": 30.2,
+        "temp_min": 15.4,
         "precipitacion_mm": 0.0,
         "prob_precipitacion": 0,
-        "viento_max_kmh": 7.1,
-        "rafagas_max_kmh": 22.3,
-        "viento_direccion_grados": 215,
+        "viento_max_kmh": 5.4,
+        "rafagas_max_kmh": 16.9,
+        "viento_direccion_grados": 214,
         "viento_direccion": "SO"
       },
       {
@@ -56,30 +43,43 @@
         "codigo_wmo": 3,
         "condicion": "nublado",
         "temp_max": 33.3,
-        "temp_min": 17.8,
+        "temp_min": 18.7,
         "precipitacion_mm": 0.0,
-        "prob_precipitacion": 1,
-        "viento_max_kmh": 10.4,
-        "rafagas_max_kmh": 27.4,
-        "viento_direccion_grados": 341,
-        "viento_direccion": "N"
+        "prob_precipitacion": 2,
+        "viento_max_kmh": 12.7,
+        "rafagas_max_kmh": 31.0,
+        "viento_direccion_grados": 334,
+        "viento_direccion": "NO"
       },
       {
         "fecha": "2026-12-18",
+        "codigo_wmo": 53,
+        "condicion": "lluvia",
+        "temp_max": 29.5,
+        "temp_min": 21.1,
+        "precipitacion_mm": 2.5,
+        "prob_precipitacion": 57,
+        "viento_max_kmh": 16.3,
+        "rafagas_max_kmh": 32.8,
+        "viento_direccion_grados": 141,
+        "viento_direccion": "SE"
+      },
+      {
+        "fecha": "2026-12-19",
         "codigo_wmo": 51,
         "condicion": "lluvia",
-        "temp_max": 32.4,
-        "temp_min": 21.9,
-        "precipitacion_mm": 1.0,
-        "prob_precipitacion": 41,
-        "viento_max_kmh": 13.9,
-        "rafagas_max_kmh": 28.8,
-        "viento_direccion_grados": 222,
-        "viento_direccion": "SO"
+        "temp_max": 33.3,
+        "temp_min": 20.9,
+        "precipitacion_mm": 0.7,
+        "prob_precipitacion": 12,
+        "viento_max_kmh": 14.6,
+        "rafagas_max_kmh": 31.0,
+        "viento_direccion_grados": 115,
+        "viento_direccion": "SE"
       }
     ]
   },
-  "clima_actualizado_en": "2026-12-14T19:31:39Z",
+  "clima_actualizado_en": "2026-12-15T12:05:11Z",
   "estaciones": [
     {
       "id": "salto_grande_abajo",
