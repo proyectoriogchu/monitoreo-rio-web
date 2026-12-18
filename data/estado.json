@@ -1,5 +1,5 @@
 {
-  "generado_en": "2026-12-18T00:13:40Z",
+  "generado_en": "2026-12-18T06:15:37Z",
   "periodo_lluvia": "Período 22/10/26 09:00hs al 23/10/26 09:00hs",
   "lluvia_actualizado_en": "2026-10-23T12:00:00Z",
   "clima": {
@@ -156,36 +156,12 @@
       "nombre": "Gualeguaychú",
       "nivel": "Sin Datos",
       "lluvia_24h_mm": null,
-      "valor_actual": 1.99,
+      "valor_actual": 2.01,
       "tendencia": "baja",
-      "hora_actualizacion": "21hs",
-      "variacion_1h": -0.01,
-      "variacion_24h": -0.08,
+      "hora_actualizacion": "03hs",
+      "variacion_1h": -0.04,
+      "variacion_24h": 0.01,
       "historial": [
-        {
-          "fecha": "2026-12-16T01:00:00Z",
-          "valor": 1.99
-        },
-        {
-          "fecha": "2026-12-16T02:00:00Z",
-          "valor": 1.97
-        },
-        {
-          "fecha": "2026-12-16T03:29:17Z",
-          "valor": 1.96
-        },
-        {
-          "fecha": "2026-12-16T04:00:00Z",
-          "valor": 1.95
-        },
-        {
-          "fecha": "2026-12-16T05:00:00Z",
-          "valor": 1.95
-        },
-        {
-          "fecha": "2026-12-16T06:00:00Z",
-          "valor": 1.95
-        },
         {
           "fecha": "2026-12-16T07:00:00Z",
           "valor": 1.96
@@ -353,9 +329,33 @@
         {
           "fecha": "2026-12-18T00:13:40Z",
           "valor": 1.99
+        },
+        {
+          "fecha": "2026-12-18T01:00:00Z",
+          "valor": 2.02
+        },
+        {
+          "fecha": "2026-12-18T02:00:00Z",
+          "valor": 2.06
+        },
+        {
+          "fecha": "2026-12-18T03:00:00Z",
+          "valor": 2.06
+        },
+        {
+          "fecha": "2026-12-18T04:00:00Z",
+          "valor": 2.05
+        },
+        {
+          "fecha": "2026-12-18T05:00:00Z",
+          "valor": 2.05
+        },
+        {
+          "fecha": "2026-12-18T06:15:37Z",
+          "valor": 2.01
         }
       ],
-      "nivel_actualizado_en": "2026-12-18T00:13:40Z",
+      "nivel_actualizado_en": "2026-12-18T06:15:37Z",
       "valores_descartados": [],
       "lectura_a_confirmar": false
     },
