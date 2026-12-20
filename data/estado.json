@@ -1,5 +1,5 @@
 {
-  "generado_en": "2026-12-19T21:53:54Z",
+  "generado_en": "2026-12-20T00:29:49Z",
   "periodo_lluvia": "Período 22/10/26 09:00hs al 23/10/26 09:00hs",
   "lluvia_actualizado_en": "2026-10-23T12:00:00Z",
   "clima": {
@@ -158,22 +158,10 @@
       "lluvia_24h_mm": null,
       "valor_actual": 2.34,
       "tendencia": "estable",
-      "hora_actualizacion": "18hs",
+      "hora_actualizacion": "21hs",
       "variacion_1h": 0.0,
-      "variacion_24h": 0.19,
+      "variacion_24h": 0.17,
       "historial": [
-        {
-          "fecha": "2026-12-17T22:00:00Z",
-          "valor": 2.0
-        },
-        {
-          "fecha": "2026-12-17T23:00:00Z",
-          "valor": 2.0
-        },
-        {
-          "fecha": "2026-12-18T00:13:40Z",
-          "valor": 1.99
-        },
         {
           "fecha": "2026-12-18T01:00:00Z",
           "valor": 2.02
@@ -349,9 +337,21 @@
         {
           "fecha": "2026-12-19T21:53:54Z",
           "valor": 2.34
+        },
+        {
+          "fecha": "2026-12-19T22:00:00Z",
+          "valor": 2.34
+        },
+        {
+          "fecha": "2026-12-19T23:00:00Z",
+          "valor": 2.34
+        },
+        {
+          "fecha": "2026-12-20T00:29:49Z",
+          "valor": 2.34
         }
       ],
-      "nivel_actualizado_en": "2026-12-19T21:53:54Z",
+      "nivel_actualizado_en": "2026-12-20T00:29:49Z",
       "valores_descartados": [],
       "lectura_a_confirmar": false
     },
