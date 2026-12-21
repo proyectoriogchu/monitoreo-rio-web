@@ -1,5 +1,5 @@
 {
-  "generado_en": "2026-12-21T00:12:59Z",
+  "generado_en": "2026-12-21T06:54:43Z",
   "periodo_lluvia": "Período 22/10/26 09:00hs al 23/10/26 09:00hs",
   "lluvia_actualizado_en": "2026-10-23T12:00:00Z",
   "clima": {
@@ -156,36 +156,12 @@
       "nombre": "Gualeguaychú",
       "nivel": "Sin Datos",
       "lluvia_24h_mm": null,
-      "valor_actual": 2.36,
+      "valor_actual": 2.31,
       "tendencia": "estable",
-      "hora_actualizacion": "21hs",
+      "hora_actualizacion": "03hs",
       "variacion_1h": 0.0,
-      "variacion_24h": 0.02,
+      "variacion_24h": -0.06,
       "historial": [
-        {
-          "fecha": "2026-12-19T01:54:12Z",
-          "valor": 2.19
-        },
-        {
-          "fecha": "2026-12-19T02:00:00Z",
-          "valor": 2.19
-        },
-        {
-          "fecha": "2026-12-19T03:00:00Z",
-          "valor": 2.19
-        },
-        {
-          "fecha": "2026-12-19T04:00:00Z",
-          "valor": 2.19
-        },
-        {
-          "fecha": "2026-12-19T05:00:00Z",
-          "valor": 2.21
-        },
-        {
-          "fecha": "2026-12-19T06:00:00Z",
-          "valor": 2.21
-        },
         {
           "fecha": "2026-12-19T07:29:17Z",
           "valor": 2.21
@@ -353,9 +329,33 @@
         {
           "fecha": "2026-12-21T00:12:59Z",
           "valor": 2.36
+        },
+        {
+          "fecha": "2026-12-21T01:00:00Z",
+          "valor": 2.36
+        },
+        {
+          "fecha": "2026-12-21T02:00:00Z",
+          "valor": 2.36
+        },
+        {
+          "fecha": "2026-12-21T03:00:00Z",
+          "valor": 2.36
+        },
+        {
+          "fecha": "2026-12-21T04:00:00Z",
+          "valor": 2.31
+        },
+        {
+          "fecha": "2026-12-21T05:00:00Z",
+          "valor": 2.31
+        },
+        {
+          "fecha": "2026-12-21T06:54:43Z",
+          "valor": 2.31
         }
       ],
-      "nivel_actualizado_en": "2026-12-21T00:12:59Z",
+      "nivel_actualizado_en": "2026-12-21T06:54:43Z",
       "valores_descartados": [],
       "lectura_a_confirmar": false
     },
