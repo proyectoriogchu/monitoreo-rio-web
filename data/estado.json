@@ -1,5 +1,5 @@
 {
-  "generado_en": "2026-12-22T19:48:24Z",
+  "generado_en": "2026-12-22T20:13:33Z",
   "periodo_lluvia": "Período 22/10/26 09:00hs al 23/10/26 09:00hs",
   "lluvia_actualizado_en": "2026-10-23T12:00:00Z",
   "clima": {
@@ -156,36 +156,12 @@
       "nombre": "Gualeguaychú",
       "nivel": "Sin Datos",
       "lluvia_24h_mm": null,
-      "valor_actual": 2.41,
+      "valor_actual": 2.42,
       "tendencia": "estable",
-      "hora_actualizacion": "10hs",
+      "hora_actualizacion": "17hs",
       "variacion_1h": 0.0,
-      "variacion_24h": 0.04,
+      "variacion_24h": 0.09,
       "historial": [
-        {
-          "fecha": "2026-12-20T14:00:00Z",
-          "valor": 2.31
-        },
-        {
-          "fecha": "2026-12-20T15:00:00Z",
-          "valor": 2.31
-        },
-        {
-          "fecha": "2026-12-20T16:52:12Z",
-          "valor": 2.31
-        },
-        {
-          "fecha": "2026-12-20T17:00:00Z",
-          "valor": 2.33
-        },
-        {
-          "fecha": "2026-12-20T18:00:00Z",
-          "valor": 2.34
-        },
-        {
-          "fecha": "2026-12-20T19:00:00Z",
-          "valor": 2.34
-        },
         {
           "fecha": "2026-12-20T20:28:16Z",
           "valor": 2.34
@@ -353,9 +329,37 @@
         {
           "fecha": "2026-12-22T13:31:46Z",
           "valor": 2.41
+        },
+        {
+          "fecha": "2026-12-22T14:00:00Z",
+          "valor": 2.39
+        },
+        {
+          "fecha": "2026-12-22T15:00:00Z",
+          "valor": 2.4
+        },
+        {
+          "fecha": "2026-12-22T16:00:00Z",
+          "valor": 2.4
+        },
+        {
+          "fecha": "2026-12-22T17:00:00Z",
+          "valor": 2.4
+        },
+        {
+          "fecha": "2026-12-22T18:00:00Z",
+          "valor": 2.4
+        },
+        {
+          "fecha": "2026-12-22T19:00:00Z",
+          "valor": 2.42
+        },
+        {
+          "fecha": "2026-12-22T20:13:33Z",
+          "valor": 2.42
         }
       ],
-      "nivel_actualizado_en": "2026-12-22T13:31:46Z",
+      "nivel_actualizado_en": "2026-12-22T20:13:33Z",
       "valores_descartados": [],
       "lectura_a_confirmar": false
     },
