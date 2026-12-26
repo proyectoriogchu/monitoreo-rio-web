@@ -1,5 +1,5 @@
 {
-  "generado_en": "2026-12-26T15:11:03Z",
+  "generado_en": "2026-12-26T15:21:00Z",
   "periodo_lluvia": "Período 22/10/26 09:00hs al 23/10/26 09:00hs",
   "lluvia_actualizado_en": "2026-10-23T12:00:00Z",
   "clima": {
@@ -45,7 +45,7 @@
         "temp_max": 29.5,
         "temp_min": 18.3,
         "precipitacion_mm": 0.0,
-        "prob_precipitacion": 2,
+        "prob_precipitacion": 4,
         "viento_max_kmh": 15.4,
         "rafagas_max_kmh": 32.0,
         "viento_direccion_grados": 59,
@@ -58,7 +58,7 @@
         "temp_max": 29.7,
         "temp_min": 18.1,
         "precipitacion_mm": 0.0,
-        "prob_precipitacion": 10,
+        "prob_precipitacion": 6,
         "viento_max_kmh": 13.8,
         "rafagas_max_kmh": 25.6,
         "viento_direccion_grados": 35,
@@ -71,7 +71,7 @@
         "temp_max": 28.6,
         "temp_min": 17.6,
         "precipitacion_mm": 4.8,
-        "prob_precipitacion": 51,
+        "prob_precipitacion": 57,
         "viento_max_kmh": 29.1,
         "rafagas_max_kmh": 68.8,
         "viento_direccion_grados": 200,
@@ -79,7 +79,7 @@
       }
     ]
   },
-  "clima_actualizado_en": "2026-12-26T14:36:26Z",
+  "clima_actualizado_en": "2026-12-26T15:21:00Z",
   "estaciones": [
     {
       "id": "salto_grande_abajo",
