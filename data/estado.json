@@ -1,5 +1,5 @@
 {
-  "generado_en": "2026-12-28T08:11:00Z",
+  "generado_en": "2026-12-28T09:11:05Z",
   "periodo_lluvia": "Período 22/10/26 09:00hs al 23/10/26 09:00hs",
   "lluvia_actualizado_en": "2026-10-23T12:00:00Z",
   "clima": {
@@ -156,10 +156,10 @@
       "nombre": "Gualeguaychú",
       "nivel": "Sin Datos",
       "lluvia_24h_mm": null,
-      "valor_actual": 3.83,
+      "valor_actual": 3.84,
       "tendencia": "sube",
-      "hora_actualizacion": "05hs",
-      "variacion_1h": 0.02,
+      "hora_actualizacion": "06hs",
+      "variacion_1h": 0.01,
       "variacion_24h": 0.26,
       "historial": [
         {
@@ -353,9 +353,13 @@
         {
           "fecha": "2026-12-28T08:11:00Z",
           "valor": 3.83
+        },
+        {
+          "fecha": "2026-12-28T09:11:05Z",
+          "valor": 3.84
         }
       ],
-      "nivel_actualizado_en": "2026-12-28T08:11:00Z",
+      "nivel_actualizado_en": "2026-12-28T09:11:05Z",
       "valores_descartados": [],
       "lectura_a_confirmar": false
     },
