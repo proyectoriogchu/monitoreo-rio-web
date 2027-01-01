@@ -1,5 +1,5 @@
 {
-  "generado_en": "2027-01-01T21:03:34Z",
+  "generado_en": "2027-01-01T22:03:30Z",
   "periodo_lluvia": "Período 22/10/26 09:00hs al 23/10/26 09:00hs",
   "lluvia_actualizado_en": "2026-10-23T12:00:00Z",
   "clima": {
@@ -157,15 +157,11 @@
       "nivel": "Sin Datos",
       "lluvia_24h_mm": null,
       "valor_actual": 4.17,
-      "tendencia": "baja",
-      "hora_actualizacion": "18hs",
-      "variacion_1h": -0.02,
-      "variacion_24h": -0.19,
+      "tendencia": "estable",
+      "hora_actualizacion": "19hs",
+      "variacion_1h": 0.0,
+      "variacion_24h": -0.18,
       "historial": [
-        {
-          "fecha": "2026-12-30T21:03:36Z",
-          "valor": 4.19
-        },
         {
           "fecha": "2026-12-30T22:03:39Z",
           "valor": 4.22
@@ -357,9 +353,13 @@
         {
           "fecha": "2027-01-01T21:03:34Z",
           "valor": 4.17
+        },
+        {
+          "fecha": "2027-01-01T22:03:30Z",
+          "valor": 4.17
         }
       ],
-      "nivel_actualizado_en": "2027-01-01T21:03:34Z",
+      "nivel_actualizado_en": "2027-01-01T22:03:30Z",
       "valores_descartados": [],
       "lectura_a_confirmar": false
     },
